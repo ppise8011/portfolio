@@ -1,15 +1,488 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="Fav-icon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pranav Pise</title>
-    <script type="module" crossorigin src="/portfolio/assets/index-DhYQZ7Uw.js"></script>
-    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-BowDpp-w.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
-</html>
+<html lang="en" class="mode-2d">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pranav Pise</title>
+  <meta name="description" content="Pranav Pise, web developer in Pune. Shopify, WordPress, Webflow and React websites, an in-house CRM and website security, with 23 live projects to walk through.">
+  <meta name="theme-color" content="#141B2B">
+  <meta property="og:title" content="Pranav Pise, web developer">
+  <meta property="og:image" content="https://ppise8011.github.io/portfolio/lane.webp">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <script>
+    // Choose 3D or 2D before first paint, so the page never flashes the wrong one.
+    (function () {
+      var saved; try { saved = localStorage.getItem('view'); } catch (e) {}
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var gl = false;
+      try { gl = !!document.createElement('canvas').getContext('webgl2'); } catch (e) {}
+      window.__canGL = gl;
+      if (gl && (saved ? saved === '3d' : !calm)) document.documentElement.className = 'mode-3d';
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-WMDxvhf7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-UruehBwT.css">
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to all projects</a>
+  <canvas id="lane" aria-hidden="true"></canvas>
+  <div id="scrim" aria-hidden="true"><i></i><i></i><i></i></div>
 
+  <header class="bar">
+    <a class="mark" href="#top">Pranav Pise</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="view" type="button" hidden>2D view</button>
+  </header>
+
+  <main>
+    <section id="top" class="hero" data-pose="hero">
+      <div class="copy">
+        <p class="hi">Hey, I'm <strong>Pranav Pise</strong></p>
+        <h1>I build shopfronts for the web</h1>
+        <p class="lead">A passionate frontend web developer with 4+ years of experience crafting modern, responsive and high-performing websites using Shopify, WordPress, Webflow, React and Tailwind CSS.</p>
+        <p class="actions"><a class="btn" href="#work">View my work</a> <button class="btn ghost only-3d" type="button" data-drive>Drive the rickshaw</button> <a class="link" href="mailto:pranavpise8011@gmail.com">Hire me</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="about" data-pose="about">
+      <div class="copy">
+        <h2>About me</h2>
+        <p>With solid experience in developing responsive e-commerce websites, I focus on delivering scalable and user-focused digital solutions. From full-site redesigns to subtle UI optimizations, I contribute to impactful product experiences.</p>
+        <p>I have led frontend tasks, UX improvements and real-time data integrations for high-performing brands.</p>
+        <ol class="jobs">
+          <li><b>White Warbler Communications</b><span>Senior Web Developer, since February 2025</span></li>
+          <li><b>Barcadly Services</b><span>Web Developer, June 2024 to January 2025</span></li>
+          <li><b>Walstar Technology</b><span>Web Developer, July 2023 to June 2024</span></li>
+          <li><b>D.Y. Patil College of Engineering and Technology, Kolhapur</b><span>B.Tech in Computer Science, 2023</span></li>
+        </ol>
+        <p class="actions"><a class="btn" href="#contact">Get in touch</a> <a class="link" href="./Pranav_Pise_.pdf" download>Download CV</a></p>
+      </div>
+    </section>
+
+    <section id="work" class="work-intro" data-pose="work">
+      <div class="copy">
+        <h2>Selected Live Projects</h2>
+        <p class="lead">Six up close, then all 23 together. Every one is a real site you can visit.</p>
+      </div>
+    </section>
+
+    
+<section class="shop" data-pose="shop-0" data-side="left" aria-labelledby="f-fable-and-figs">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-fable-and-figs">Fable &amp; Figs</h3>
+      <p class="trade">Dry fruits and nuts</p>
+      <p>An online shop for premium dry fruits, nuts and gift boxes from Truecrop Foods.</p>
+      
+      <p class="actions"><a class="btn" href="https://truecropfoods.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Fable &amp; Figs (opens in a new tab)</span></a> <button class="link" type="button" data-open="fable-and-figs">See screenshots<span class="vh"> of Fable &amp; Figs</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/fable-and-figs-desktop.webp" width="1280" height="800" loading="lazy" alt="Fable &amp; Figs home page on a desktop screen">
+      <img class="m" src="shots/fable-and-figs-mobile.webp" width="484" height="968" loading="lazy" alt="Fable &amp; Figs home page on a phone">
+    </figure>
+  </div>
+</section>
+<section class="shop" data-pose="shop-1" data-side="right" aria-labelledby="f-manore">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-manore">Manore</h3>
+      <p class="trade">Men's skincare</p>
+      <p>Skincare made for Indian men in their 30s, sold as a two-step morning routine.</p>
+      
+      <p class="actions"><a class="btn" href="https://manore.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Manore (opens in a new tab)</span></a> <button class="link" type="button" data-open="manore">See screenshots<span class="vh"> of Manore</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/manore-desktop.webp" width="1280" height="800" loading="lazy" alt="Manore home page on a desktop screen">
+      <img class="m" src="shots/manore-mobile.webp" width="484" height="968" loading="lazy" alt="Manore home page on a phone">
+    </figure>
+  </div>
+</section>
+<section class="shop" data-pose="shop-2" data-side="left" aria-labelledby="f-oatful">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-oatful">Oatful</h3>
+      <p class="trade">Granola butter</p>
+      <p>An online shop for nut-free, vegan granola butter made from oats.</p>
+      
+      <p class="actions"><a class="btn" href="https://www.oatful.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Oatful (opens in a new tab)</span></a> <button class="link" type="button" data-open="oatful">See screenshots<span class="vh"> of Oatful</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/oatful-desktop.webp" width="1280" height="800" loading="lazy" alt="Oatful home page on a desktop screen">
+      <img class="m" src="shots/oatful-mobile.webp" width="484" height="968" loading="lazy" alt="Oatful home page on a phone">
+    </figure>
+  </div>
+</section>
+<section class="shop" data-pose="shop-3" data-side="right" aria-labelledby="f-pillar-stone">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-pillar-stone">Pillar Stone</h3>
+      <p class="trade">Real estate</p>
+      <p>A Dubai real estate company presenting communities and projects from major developers.</p>
+      
+      <p class="actions"><a class="btn" href="https://pillar-stone.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Pillar Stone (opens in a new tab)</span></a> <button class="link" type="button" data-open="pillar-stone">See screenshots<span class="vh"> of Pillar Stone</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/pillar-stone-desktop.webp" width="1280" height="800" loading="lazy" alt="Pillar Stone home page on a desktop screen">
+      <img class="m" src="shots/pillar-stone-mobile.webp" width="484" height="968" loading="lazy" alt="Pillar Stone home page on a phone">
+    </figure>
+  </div>
+</section>
+<section class="shop" data-pose="shop-4" data-side="left" aria-labelledby="f-makhanawala">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-makhanawala">Makhanawala</h3>
+      <p class="trade">Healthy snacks</p>
+      <p>An online shop for roasted makhana, millet puffs and healthy chips.</p>
+      <p>Redesigned the entire site for enhanced user experience and conversion.</p>
+      <p class="actions"><a class="btn" href="https://makhanawala.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Makhanawala (opens in a new tab)</span></a> <button class="link" type="button" data-open="makhanawala">See screenshots<span class="vh"> of Makhanawala</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/makhanawala-desktop.webp" width="1280" height="800" loading="lazy" alt="Makhanawala home page on a desktop screen">
+      <img class="m" src="shots/makhanawala-mobile.webp" width="484" height="968" loading="lazy" alt="Makhanawala home page on a phone">
+    </figure>
+  </div>
+</section>
+<section class="shop" data-pose="shop-5" data-side="right" aria-labelledby="f-svvad-pro">
+  <div class="shop-stick">
+    <div class="copy">
+      <h3 id="f-svvad-pro">SVVAD Pro</h3>
+      <p class="trade">Protein foods</p>
+      <p>An online shop for high-protein cookies, cereals, staples and premixes.</p>
+      
+      <p class="actions"><a class="btn" href="https://www.svvadpro.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of SVVAD Pro (opens in a new tab)</span></a> <button class="link" type="button" data-open="svvad-pro">See screenshots<span class="vh"> of SVVAD Pro</span></button></p>
+    </div>
+    <figure class="flat">
+      <img class="d" src="shots/svvad-pro-desktop.webp" width="1280" height="800" loading="lazy" alt="SVVAD Pro home page on a desktop screen">
+      <img class="m" src="shots/svvad-pro-mobile.webp" width="484" height="968" loading="lazy" alt="SVVAD Pro home page on a phone">
+    </figure>
+  </div>
+</section>
+
+    
+<section id="workshop" class="shop place" data-pose="workshop" data-side="left" aria-labelledby="r-work">
+  <div class="shop-stick">
+    <div class="copy">
+      <h2 id="r-work">The Workshop</h2>
+      <p class="trade">In-house CRM and time tracker</p>
+      <p>White Warbler Communications' own CRM, shown here with a time tracker beside it. I look after the CRM: keeping the code tidy, tracking down errors and improving its screens.</p>
+      <p class="actions"><button class="btn" type="button" id="deal">Move a deal along</button> <button class="link" type="button" id="clock">Start the clock</button></p>
+      <p class="hint">The CRM is an in-house product, still in development. Everything in this room is sample data.</p>
+      <p class="say" id="say" role="status"></p>
+    </div>
+    <div class="demo flat" aria-label="Sample board"><div id="board"></div><div id="week"></div></div>
+  </div>
+</section>
+<section id="strongroom" class="shop place" data-pose="strongroom" data-side="right" aria-labelledby="r-strong">
+  <div class="shop-stick">
+    <div class="copy">
+      <h2 id="r-strong">The Strongroom</h2>
+      <p class="trade">Website security for eSecurityIN</p>
+      <p>eSecurityIN is a cybersecurity and AI training institute. I handle security assessment and maintenance for its website.</p>
+      <ol class="layers"><li><b>Check</b><span>Look for weak points before someone else does.</span></li><li><b>Fix</b><span>Close them, then test again.</span></li><li><b>Look after</b><span>Keep the site maintained as it changes.</span></li></ol>
+      <p class="actions"><a class="btn" href="https://esecurityin.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of eSecurityIN (opens in a new tab)</span></a> <button class="link" type="button" data-open="esecurityin">See screenshots<span class="vh"> of eSecurityIN</span></button></p>
+    </div>
+    <figure class="flat still"><img src="strongroom.webp" width="1200" height="900" loading="lazy" alt="The eSecurityIN website on a plinth, with brass rings and glass shields closed around it"></figure>
+  </div>
+</section>
+
+    <section class="gate" data-pose="gate">
+      <div class="copy">
+        <h2>The whole square</h2>
+        <p class="lead">Scroll to look around, or drag. Select a shop to open it.</p>
+        <p class="actions"><button class="btn only-3d" type="button" data-drive>Drive it yourself</button> <a class="link" href="#directory">Go straight to the directory</a></p>
+      </div>
+    </section>
+
+    <section id="square" class="square" aria-label="All projects in 3D">
+      <div class="square-stick">
+        <div class="filters" role="group" aria-label="Filter shops by industry"><button type="button" data-filter="All" aria-pressed="true">All <span>23</span></button><button type="button" data-filter="Food and drink" aria-pressed="false">Food and drink <span>8</span></button><button type="button" data-filter="Health and care" aria-pressed="false">Health and care <span>3</span></button><button type="button" data-filter="Design and property" aria-pressed="false">Design and property <span>3</span></button><button type="button" data-filter="Farming and industry" aria-pressed="false">Farming and industry <span>2</span></button><button type="button" data-filter="Education and leisure" aria-pressed="false">Education and leisure <span>3</span></button></div>
+        <div class="card">
+          <div aria-live="polite">
+            <p id="c-count" class="count"></p>
+            <h3 id="c-name"></h3>
+            <p id="c-trade" class="trade"></p>
+            <p id="c-desc"></p>
+          </div>
+          <p class="actions">
+            <a id="c-visit" class="btn" target="_blank" rel="noopener" href="#">Visit live site</a>
+            <button id="c-open" class="link" type="button">See screenshots</button>
+          </p>
+          <p class="step"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="directory" class="directory" aria-labelledby="dir-h">
+      <h2 id="dir-h">Directory</h2>
+      <div class="filters" role="group" aria-label="Filter directory by industry"><button type="button" data-filter="All" aria-pressed="true">All <span>23</span></button><button type="button" data-filter="Food and drink" aria-pressed="false">Food and drink <span>8</span></button><button type="button" data-filter="Health and care" aria-pressed="false">Health and care <span>3</span></button><button type="button" data-filter="Design and property" aria-pressed="false">Design and property <span>3</span></button><button type="button" data-filter="Farming and industry" aria-pressed="false">Farming and industry <span>2</span></button><button type="button" data-filter="Education and leisure" aria-pressed="false">Education and leisure <span>3</span></button></div>
+      <ul class="rows">
+<li data-id="fable-and-figs" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="fable-and-figs" style="--sign:#532413;--ink:#F6DDB4" aria-label="See Fable &amp; Figs">
+    <img src="shots/fable-and-figs-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Fable &amp; Figs</h3><p class="trade">Dry fruits and nuts</p></div>
+  <p class="d-desc">An online shop for premium dry fruits, nuts and gift boxes from Truecrop Foods.</p>
+  <a class="link" href="https://truecropfoods.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Fable &amp; Figs (opens in a new tab)</span></a>
+</li>
+<li data-id="vedas-mantra" data-group="Health and care">
+  <button class="thumb" type="button" data-open="vedas-mantra" style="--sign:#37903F;--ink:#FFFFFF" aria-label="See Vedas Mantra">
+    <img src="shots/vedas-mantra-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Vedas Mantra</h3><p class="trade">Ayurvedic wellness</p></div>
+  <p class="d-desc">An online shop for Ayurvedic supplements and kits, with consultation booking.</p>
+  <a class="link" href="https://vedasmantra.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Vedas Mantra (opens in a new tab)</span></a>
+</li>
+<li data-id="white-warbler" data-group="Design and property">
+  <button class="thumb" type="button" data-open="white-warbler" style="--sign:#0B46B8;--ink:#FFFFFF" aria-label="See White Warbler">
+    <img src="shots/white-warbler-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>White Warbler</h3><p class="trade">Creative agency</p></div>
+  <p class="d-desc">The site of a branding, packaging, web and exhibition design agency in Pune.</p>
+  <a class="link" href="http://whitewarbler.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of White Warbler (opens in a new tab)</span></a>
+</li>
+<li data-id="purely-desi" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="purely-desi" style="--sign:#1146D0;--ink:#FFFFFF" aria-label="See Purely Desi">
+    <img src="shots/purely-desi-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Purely Desi</h3><p class="trade">Honey and ghee</p></div>
+  <p class="d-desc">An online shop for raw honey, A2 cow ghee, tulsi drops and mustard oil.</p>
+  <a class="link" href="https://thepurelydesi.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Purely Desi (opens in a new tab)</span></a>
+</li>
+<li data-id="pillar-stone" data-group="Design and property">
+  <button class="thumb" type="button" data-open="pillar-stone" style="--sign:#1D2A44;--ink:#F4E9DA" aria-label="See Pillar Stone">
+    <img src="shots/pillar-stone-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Pillar Stone</h3><p class="trade">Real estate</p></div>
+  <p class="d-desc">A Dubai real estate company presenting communities and projects from major developers.</p>
+  <a class="link" href="https://pillar-stone.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Pillar Stone (opens in a new tab)</span></a>
+</li>
+<li data-id="dealishaa" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="dealishaa" style="--sign:#C62A1B;--ink:#FFF6DC" aria-label="See Dealishaa">
+    <img src="shots/dealishaa-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Dealishaa</h3><p class="trade">Dry fruits and snacks</p></div>
+  <p class="d-desc">An online shop for dry fruits, dried fruits, makhana, seeds and mukhwas.</p>
+  <a class="link" href="https://dealishaa.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Dealishaa (opens in a new tab)</span></a>
+</li>
+<li data-id="svvad-pro" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="svvad-pro" style="--sign:#E4500F;--ink:#FFF6E6" aria-label="See SVVAD Pro">
+    <img src="shots/svvad-pro-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>SVVAD Pro</h3><p class="trade">Protein foods</p></div>
+  <p class="d-desc">An online shop for high-protein cookies, cereals, staples and premixes.</p>
+  <a class="link" href="https://www.svvadpro.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of SVVAD Pro (opens in a new tab)</span></a>
+</li>
+<li data-id="manore" data-group="Health and care">
+  <button class="thumb" type="button" data-open="manore" style="--sign:#164573;--ink:#F7DFC4" aria-label="See Manore">
+    <img src="shots/manore-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Manore</h3><p class="trade">Men's skincare</p></div>
+  <p class="d-desc">Skincare made for Indian men in their 30s, sold as a two-step morning routine.</p>
+  <a class="link" href="https://manore.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Manore (opens in a new tab)</span></a>
+</li>
+<li data-id="printezzy" data-group="">
+  <button class="thumb tile" type="button" data-open="printezzy" style="--sign:#3B4A6B;--ink:#F6F1E7" aria-label="See Printezzy">
+    <span>Printezzy</span>
+  </button>
+  <div class="d-name"><h3>Printezzy</h3></div>
+  <p class="d-desc">Open the live site to see this one.</p>
+  <a class="link" href="https://printezzy.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Printezzy (opens in a new tab)</span></a>
+</li>
+<li data-id="govind-milk" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="govind-milk" style="--sign:#003E8F;--ink:#FFFFFF" aria-label="See Govind Milk">
+    <img src="shots/govind-milk-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Govind Milk</h3><p class="trade">Dairy</p></div>
+  <p class="d-desc">The site of a dairy brand from Phaltan, covering its farm, factory, farmers and products.</p>
+  <a class="link" href="https://www.govindmilk.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Govind Milk (opens in a new tab)</span></a>
+</li>
+<li data-id="origen" data-group="Farming and industry">
+  <button class="thumb" type="button" data-open="origen" style="--sign:#1C4D30;--ink:#F7E7B8" aria-label="See Origen Agro">
+    <img src="shots/origen-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Origen Agro</h3><p class="trade">Agriculture services</p></div>
+  <p class="d-desc">Farm inputs, advice, milk collection and buy-back services for farmers in Maharashtra.</p>
+  <a class="link" href="https://origenagrotech.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Origen Agro (opens in a new tab)</span></a>
+</li>
+<li data-id="makhanawala" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="makhanawala" style="--sign:#E5387A;--ink:#FFFFFF" aria-label="See Makhanawala">
+    <img src="shots/makhanawala-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Makhanawala</h3><p class="trade">Healthy snacks</p></div>
+  <p class="d-desc">An online shop for roasted makhana, millet puffs and healthy chips.</p>
+  <a class="link" href="https://makhanawala.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Makhanawala (opens in a new tab)</span></a>
+</li>
+<li data-id="shrisiddh" data-group="">
+  <button class="thumb tile" type="button" data-open="shrisiddh" style="--sign:#4A3F63;--ink:#F6F1E7" aria-label="See Shrisiddh">
+    <span>Shrisiddh</span>
+  </button>
+  <div class="d-name"><h3>Shrisiddh</h3></div>
+  <p class="d-desc">Open the live site to see this one.</p>
+  <a class="link" href="https://shrisiddh.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Shrisiddh (opens in a new tab)</span></a>
+</li>
+<li data-id="oatful" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="oatful" style="--sign:#26703F;--ink:#E2F2A8" aria-label="See Oatful">
+    <img src="shots/oatful-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Oatful</h3><p class="trade">Granola butter</p></div>
+  <p class="d-desc">An online shop for nut-free, vegan granola butter made from oats.</p>
+  <a class="link" href="https://www.oatful.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Oatful (opens in a new tab)</span></a>
+</li>
+<li data-id="sudhamrutam" data-group="Health and care">
+  <button class="thumb" type="button" data-open="sudhamrutam" style="--sign:#8A1012;--ink:#FCE5B8" aria-label="See Sudhamrutam">
+    <img src="shots/sudhamrutam-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Sudhamrutam</h3><p class="trade">Ayurvedic products</p></div>
+  <p class="d-desc">An online shop for herbal mouth fresheners and a turmeric drink mix.</p>
+  <a class="link" href="https://sudhamrutam.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Sudhamrutam (opens in a new tab)</span></a>
+</li>
+<li data-id="indewheelers" data-group="Education and leisure">
+  <button class="thumb" type="button" data-open="indewheelers" style="--sign:#10151B;--ink:#FFFFFF" aria-label="See Indewheelers">
+    <img src="shots/indewheelers-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Indewheelers</h3><p class="trade">Motorsport</p></div>
+  <p class="d-desc">The site of a Supercross racing team, with riders, results, news and sponsors.</p>
+  <a class="link" href="http://indewheelersmotorsports.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Indewheelers (opens in a new tab)</span></a>
+</li>
+<li data-id="iiebm" data-group="Education and leisure">
+  <button class="thumb" type="button" data-open="iiebm" style="--sign:#003FA6;--ink:#FFFFFF" aria-label="See IIEBM">
+    <img src="shots/iiebm-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>IIEBM</h3><p class="trade">Business school</p></div>
+  <p class="d-desc">The site of IIEBM Indus Business School, Pune, covering its PGDM programmes and admissions.</p>
+  <a class="link" href="https://www.iiebm.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of IIEBM (opens in a new tab)</span></a>
+</li>
+<li data-id="the-red-dot-media" data-group="">
+  <button class="thumb tile" type="button" data-open="the-red-dot-media" style="--sign:#6B3038;--ink:#F6F1E7" aria-label="See The Red Dot Media">
+    <span>The Red Dot Media</span>
+  </button>
+  <div class="d-name"><h3>The Red Dot Media</h3></div>
+  <p class="d-desc">Open the live site to see this one.</p>
+  <a class="link" href="https://thereddotmedia.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of The Red Dot Media (opens in a new tab)</span></a>
+</li>
+<li data-id="shreekrupa" data-group="Farming and industry">
+  <button class="thumb" type="button" data-open="shreekrupa" style="--sign:#D9241C;--ink:#FFFFFF" aria-label="See Shreekrupa">
+    <img src="shots/shreekrupa-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Shreekrupa</h3><p class="trade">Factory automation</p></div>
+  <p class="d-desc">A factory automation company and authorised system integrator for Omron products.</p>
+  <a class="link" href="http://shreekrupa.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Shreekrupa (opens in a new tab)</span></a>
+</li>
+<li data-id="salgar" data-group="Food and drink">
+  <button class="thumb" type="button" data-open="salgar" style="--sign:#EA1C24;--ink:#FFFFFF" aria-label="See Salgar Amruttulya">
+    <img src="shots/salgar-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Salgar Amruttulya</h3><p class="trade">Tea franchise</p></div>
+  <p class="d-desc">The site of Salgar Amruttulya Chaha, a tea chain taking franchise enquiries.</p>
+  <a class="link" href="http://salgartea.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Salgar Amruttulya (opens in a new tab)</span></a>
+</li>
+<li data-id="thrillax" data-group="Education and leisure">
+  <button class="thumb" type="button" data-open="thrillax" style="--sign:#0E7FB8;--ink:#FFF3C4" aria-label="See Rukmani Thrillax">
+    <img src="shots/thrillax-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Rukmani Thrillax</h3><p class="trade">Water and adventure park</p></div>
+  <p class="d-desc">A water, adventure and agro park near Washim, with attractions and tickets.</p>
+  <a class="link" href="https://thrillax.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Rukmani Thrillax (opens in a new tab)</span></a>
+</li>
+<li data-id="ethos-milk" data-group="">
+  <button class="thumb tile" type="button" data-open="ethos-milk" style="--sign:#2F5D62;--ink:#F6F1E7" aria-label="See Ethos Milk">
+    <span>Ethos Milk</span>
+  </button>
+  <div class="d-name"><h3>Ethos Milk</h3></div>
+  <p class="d-desc">Open the live site to see this one.</p>
+  <a class="link" href="https://projects.whitewarbler.com/ethosmilk/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Ethos Milk (opens in a new tab)</span></a>
+</li>
+<li data-id="framework" data-group="Design and property">
+  <button class="thumb" type="button" data-open="framework" style="--sign:#50525F;--ink:#FFFFFF" aria-label="See Framework Designs">
+    <img src="shots/framework-desktop-sm.webp" width="640" height="400" loading="lazy" alt="">
+  </button>
+  <div class="d-name"><h3>Framework Designs</h3><p class="trade">Architecture studio</p></div>
+  <p class="d-desc">A Pune studio for architecture, interiors, landscape and urban design.</p>
+  <a class="link" href="https://frameworkdesigns.in/" target="_blank" rel="noopener">Visit live site<span class="vh"> of Framework Designs (opens in a new tab)</span></a>
+</li></ul>
+      <h3 class="sub">Off the lane</h3>
+      <ul class="rows extra">
+<li>
+  <a class="thumb tile" href="#workshop" style="--sign:#33241c;--ink:#FFD27A" tabindex="-1" aria-hidden="true"><span>The Workshop</span></a>
+  <div class="d-name"><h3>CRM and time tracker</h3><p class="trade">In development</p></div>
+  <p class="d-desc">An in-house CRM, still in development, shown with a time tracker and sample data.</p>
+  <a class="link" href="#workshop">See the workshop</a>
+</li>
+<li>
+  <button class="thumb" type="button" data-open="esecurityin" aria-label="See eSecurityIN"><img src="shots/esecurityin-desktop-sm.webp" width="640" height="400" loading="lazy" alt=""></button>
+  <div class="d-name"><h3>eSecurityIN</h3><p class="trade">Website security</p></div>
+  <p class="d-desc">Security assessment and maintenance for the website of a cybersecurity training institute.</p>
+  <a class="link" href="https://esecurityin.com/" target="_blank" rel="noopener">Visit live site<span class="vh"> of eSecurityIN (opens in a new tab)</span></a>
+</li></ul>
+      <div class="earlier">
+        <h3>From my earlier portfolio</h3>
+        <ul><li><a class="link" href="https://myurbanmonk.in/" target="_blank" rel="noopener">Urban Monk<span class="vh"> (opens in a new tab)</span></a> <span>WordPress</span></li><li><a class="link" href="https://daishik.co.in" target="_blank" rel="noopener">Daishik<span class="vh"> (opens in a new tab)</span></a> <span>Shopify</span></li><li><a class="link" href="http://lavenizzo.com/" target="_blank" rel="noopener">Lavenizzo<span class="vh"> (opens in a new tab)</span></a> <span>WordPress</span></li><li><a class="link" href="https://janakisadan.com/" target="_blank" rel="noopener">Janaki Sadan<span class="vh"> (opens in a new tab)</span></a> <span>WordPress</span></li><li><a class="link" href="https://nutricodelight.com/" target="_blank" rel="noopener">Nutrico Delight<span class="vh"> (opens in a new tab)</span></a> <span>Shopify</span></li></ul>
+      </div>
+    </section>
+
+    <section id="skills" class="skills" data-pose="skills">
+      <div class="copy">
+        <h2>Skills and services</h2>
+        <div class="services">
+          <div><h3>Web development</h3><p>Creating responsive websites and web applications with modern frameworks.</p></div>
+          <div><h3>SEO optimization</h3><p>Implementing on-page SEO practices for better visibility and faster page load.</p></div>
+          <div><h3>Project management</h3><p>Leading projects from conception to completion with agile methodologies.</p></div>
+        </div>
+        <div class="groups">
+          <div><h3>Shops and websites</h3><p>Shopify (Liquid), WordPress, Wix, Webflow, GoHighLevel</p></div>
+          <div><h3>Code</h3><p>HTML/CSS, JavaScript, PHP, React, Tailwind CSS, Git/GitHub, VS Code</p></div>
+          <div><h3>Design and search</h3><p>Figma, Canva, responsive design, SEO</p></div>
+          <div><h3>Internal business tools</h3><p>Looking after the CRM a team works in: finding errors, clearing out unused code and making its screens easier to use.</p></div>
+          <div><h3>Website security</h3><p>Checking a website for weak points, fixing them, and keeping it maintained afterwards.</p></div>
+        </div>
+        <p>Custom features. Smart animations. Clean code. Built with intent, designed for interaction.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" data-pose="contact">
+      <div class="copy">
+        <div>
+          <h2>Have a project or idea? Let’s connect</h2>
+          <ul class="ways">
+            <li><span>Email</span><a href="mailto:pranavpise8011@gmail.com">pranavpise8011@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+919067052493">+91 9067052493</a></li>
+            <li><span>Location</span>Pune, Maharashtra, India</li>
+            <li><span>Elsewhere</span><a href="https://www.linkedin.com/in/pranav-pise-48b5872a6/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.instagram.com/its_pranav_10?igsh=ZTNoNmtqYnpqNDFi" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+        <form id="mail">
+          <label for="n">Your name</label><input id="n" name="name" autocomplete="name" required>
+          <label for="msg">Your message</label><textarea id="msg" name="message" rows="4" required placeholder="Hello, I'd like to talk about..."></textarea>
+          <button class="btn" type="submit">Write the email</button>
+          <p class="hint">Opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 PranavP.co. All rights reserved.</p><a href="#top">Back to the top</a></footer>
+
+  <div id="hud" role="region" aria-label="Driving" hidden>
+    <div class="h-top"><button id="h-exit" class="btn ghost" type="button">Stop driving</button><p id="h-count" role="status"></p></div>
+    <p id="h-hint"><span class="keys">Use the arrow keys or W A S D. Press Esc to stop.</span><span class="taps">Hold the buttons to steer and go.</span></p>
+    <div id="h-card" class="card" hidden>
+      <div aria-live="polite"><h3 id="h-name"></h3><p id="h-trade" class="trade"></p></div>
+      <p class="actions"><a id="h-visit" class="btn" target="_blank" rel="noopener" href="#">Visit live site</a> <button id="h-open" class="link" type="button">See screenshots</button></p>
+    </div>
+    <div class="pad left"><button type="button" data-key="left" aria-label="Steer left"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><button type="button" data-key="right" aria-label="Steer right"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+    <div class="pad right"><button type="button" data-key="down" aria-label="Reverse"><svg viewBox="0 0 24 24"><path d="m4 9 8 8 8-8"/></svg></button><button type="button" data-key="up" aria-label="Go"><svg viewBox="0 0 24 24"><path d="m4 15 8-8 8 8"/></svg></button></div>
+  </div>
+
+  <dialog id="sheet" aria-labelledby="s-name">
+    <button id="s-close" type="button">Close</button>
+    <div class="s-head"><div><h2 id="s-name"></h2><p id="s-trade" class="trade"></p><p id="s-desc"></p></div>
+      <a id="s-visit" class="btn" target="_blank" rel="noopener" href="#">Visit live site</a></div>
+    <div id="s-shots" class="s-shots"></div>
+  </dialog>
+</body>
+</html>
